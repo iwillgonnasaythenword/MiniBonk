@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d93982c886e76814e9eccac0835da0fc, type: 3}
+  m_Name: Enemy_ArenaBoss
+  m_EditorClassIdentifier: Assembly-CSharp::MiniBonk.Enemies.EnemyTypeConfig
+  enemyName: Arena Warden
+  maxHealth: 340
+  moveSpeed: 2.4
+  contactDamage: 22
+  contactCooldown: 0.85
+  hitRadius: 1.35
+  knockbackResistance: 0.92
+  xpDropValue: 25
+  coinDropChance: 1
+  healDropChance: 0.6
